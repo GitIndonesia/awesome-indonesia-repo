@@ -229,6 +229,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Jandapress](https://github.com/sinkaroid/jandapress) - RESTful API for the doujinboards with gather in mind.
 - [Movion](https://github.com/hiwijaya/movion) - 🎬 Your daily dose of movie updates.
 - [Bukumark](https://github.com/LIGMATV/Bukumark) - Bookmark manager that keep you simple with beautiful UI
+- [snap-signature](https://github.com/FSA-G/snap-signature) - Signatures and request headers for SNAP BI (Standar Nasional Open API Pembayaran), Bank Indonesia's open payment API standard, for Node.js.
 
 ## Java
 
