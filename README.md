@@ -473,3 +473,4 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 ## Contributors
 
 Please see [CONTRIBUTING](CONTRIBUTING.md) for details. This project exists thanks to [all the people who contribute](https://github.com/GitIndonesia/awesome-indonesia-repo/graphs/contributors).
+- [id-statement-cleaner](https://arthurdubois-dev.github.io/id-statement-cleaner/) - Browser-based BCA/Mandiri CSV cleaner (dot thousands, comma decimals, CR/DB).
