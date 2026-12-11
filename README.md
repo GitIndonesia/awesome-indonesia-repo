@@ -381,6 +381,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Janda](https://github.com/sinkaroid/janda) - A featureful Python library covers most popular doujinshi API.
 - [Tomoe](https://github.com/sinkaroid/tomoe) - A reliable doujinshi downloader for mankind.
 - [Booru](https://github.com/sinkaroid/booru) - Python bindings for Booru imageboards.
+- [LokaRPG](https://github.com/isyanpcr/LokaRPG) - Automatic RPG Maker MV English-to-Indonesian (EN → ID) game translator with escape-code shielding, 4-line pixel-aware layout engine, Indonesian post-editing, and local FastAPI Web UI & CLI.
 
 ## R
 
