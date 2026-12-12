@@ -416,6 +416,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Peta Indonesia GeoJSON](https://github.com/ans-4175/peta-indonesia-geojson) - Provincial GeoJSON data for Indonesia. Useful for making choropleth visualizations for Data Science projects. (by [ans-4175](https://github.com/ans-4175))
 - [thedev.id](https://github.com/fransallen/thedev.id) - An identity for developers on the web. (Subdomain)
 - [merahputih.moe](https://github.com/ScathachGrip/merahputih.moe) - 📦 Pretty and moe subdomains to host your weeb project.
+- [adip-tools](https://github.com/adiprmx/adip-tools) - 1,262 free Indonesian-language tools (calculators, converters, generators); installable as a PWA, most run fully offline.
 
 ## Community
 
