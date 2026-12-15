@@ -232,6 +232,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [snap-signature](https://github.com/FSA-G/snap-signature) - Signatures and request headers for SNAP BI (Standar Nasional Open API Pembayaran), Bank Indonesia's open payment API standard, for Node.js.
 - [coretax-xml](https://github.com/FSA-G/coretax-xml) - Validate output tax invoices (Faktur Pajak Keluaran) and build the XML for import into DJP Coretax. Library and CLI with no dependencies.
 - [hari-libur](https://github.com/FSA-G/hari-libur) - Indonesian national holidays and cuti bersama (joint leave days) from the SKB 3 Menteri, with working-day arithmetic for JavaScript and TypeScript.
+- [coretax-mcp](https://github.com/ridloabelian/coretax-mcp) - Offline deterministic MCP server for Indonesia Coretax DJP (e-Faktur, Retur, e-Bupot Unifikasi, PPh 21 TER, SPT Masa PPN reconciliation).
 
 ## Java
 
