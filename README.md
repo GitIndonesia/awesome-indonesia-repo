@@ -421,6 +421,8 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [merahputih.moe](https://github.com/ScathachGrip/merahputih.moe) - 📦 Pretty and moe subdomains to host your weeb project.
 - [adip-tools](https://github.com/adiprmx/adip-tools) - 1,262 free Indonesian-language tools (calculators, converters, generators); installable as a PWA, most run fully offline.
 
+- [Pasal.id MCP](https://github.com/Aturio/pasal-id-mcp) - Open Indonesian legislation platform ([pasal.id](https://pasal.id)) and hosted MCP server for searching 200,000+ national and regional regulations and Constitutional Court (MK) decisions from Claude, ChatGPT, Cursor, and Gemini CLI.
+
 ## Community
 
 - [Komunitas Git Indonesia](https://github.com/GitIndonesia)
