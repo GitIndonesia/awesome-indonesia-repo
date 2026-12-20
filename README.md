@@ -178,8 +178,6 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 ## Haskell
 
-- [juancuk-hs](https://github.com/bejoistic/juancuk-hs) - Onion vanity URL generator written in Haskell.
-- [blockell](https://github.com/bejoistic/blockell) - Experimental blockchain implementation using Haskell.
 
 ## Rust
 
@@ -189,7 +187,6 @@ This list aims to inspire others and hopefully give encouragement for individual
 ## JavaScript
 
 - [zakat-mal](https://github.com/codesbykhairannoor/zakat-mal) - Zero-dependency Fiqh-verified Zakat Mal calculation engine for Islamic finance (AAOIFI 35 & BAZNAS).
-- [PandaJS](https://github.com/rizki4106/pandajs) - Pandajs is a library for create REST SERVER.
 - [PhantomJS](https://github.com/ariya/phantomjs) - Scriptable Headless WebKit.
 - [jQuery Calx](https://github.com/xsanisty/jquery-calx) - jQuery plugin for creating formula-based calculation.
 - [JVFloat.js](https://github.com/maman/JVFloat.js) - jQuery / Zepto plugin to emulate Matt D. Smith's floating placeholder text.
@@ -204,7 +201,6 @@ This list aims to inspire others and hopefully give encouragement for individual
 - [Soya Next](https://github.com/traveloka/soya-next) - An opinionated configured Next.js framework.
 - [Angkot](https://github.com/widatama/angkot) - A searchable Jakarta's public transportation routes.
 - [Iyem](https://github.com/lukluk/iyem) - Simple implementation multi thread in Node.js.
-- [react-electron-starter](https://github.com/hikmahgumelar/react-electron-starter) - A starter for create apps with Electron and ReactJS.
 - [cra-universal](https://github.com/antonybudianto/cra-universal) - Create React App companion for universal app. No eject, zero config, full HMR, and more.
 - [PodengJS](https://github.com/slaveofcode/podeng) - Simple JSON value normalization to make everything gone right.
 - [SFDatabase-js](https://github.com/ScarletsFiction/SFDatabase-js) - A database library for Browser and Node.js.
@@ -238,7 +234,6 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 ## Java
 
 - [AndKasir](https://github.com/andriawan/AndKasir) - AndKasir merupakan Aplikasi Open Source berbasis Desktop yang dibangun dengan teknologi Java untuk kebutuhan retail perusahaan menengah dalam mengatur aktifitas barang masuk dan keluar.
-- [KalkulatorPrefix2Digit](https://github.com/adikurniawanid/JavaKalkulatorPrefix2Digit) - Kalkulator prefix 2 digit java dengan menggunakan struktur data Stack.
 
 ## Angular
 
@@ -372,12 +367,10 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 
 - [Corvin](https://github.com/codesbykhairannoor/corvin) - Mesin Cognitive Boundary, Anti-Sycophancy & Grudge-Memory untuk agen AI berdaulat berbasis dinamika afektif dan Game Theory.
 - [WordGraph](https://github.com/tistaharahap/WordGraph) - Weighting word frequency graph.
-- [fasttext](https://github.com/salestock/fastText.py) - A Python interface for Facebook fastText.
 - [HSR](https://github.com/pyk/hsr) - Hand signals recognition using Convolutional Neural Network implemented in TensorFlow.
 - [KBBI Python](https://github.com/laymonage/kbbi-python) - Modul Python untuk mengambil entri sebuah kata/frase dalam KBBI Daring.
 - [Excel2api](https://github.com/FerdinaKusumah/excel2api) - Convert your excel data as api.
 - [Simple Face Recognition](https://github.com/FerdinaKusumah/face-recognition-webservice) - Simple face recognition with example.
-- [Corona data api](https://github.com/FerdinaKusumah/corona-api) - Corona data api with realtime data.
 - [Generate Random Password](https://github.com/hrtywhy/Random-Password-Generator) - Generate your random password and send it via Gmail.
 - [PDDIKTI.kemdikbud](https://github.com/IlhamriSKY/PDDIKTI-kemdikbud-API) - Unofficial pddikti kemdikbud API Wrapper.
 - [Janda](https://github.com/sinkaroid/janda) - A featureful Python library covers most popular doujinshi API.
