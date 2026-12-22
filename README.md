@@ -183,6 +183,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 - [Fido](https://github.com/codenoid/Fido) - Distributed Storage, Easily distribute your data accross disk/node.
 - [Learn Rust](https://github.com/evilfactorylabs/belajar-rust) - Learn Rust From Scratch
+- [undo](https://github.com/itsundoable/undo-cli) - Savepoints for code, databases and env files, so anything an AI coding agent changes can be rolled back with one command.
 
 ## JavaScript
 
