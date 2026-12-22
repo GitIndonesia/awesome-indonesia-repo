@@ -183,6 +183,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 
 - [Fido](https://github.com/codenoid/Fido) - Distributed Storage, Easily distribute your data accross disk/node.
 - [Learn Rust](https://github.com/evilfactorylabs/belajar-rust) - Learn Rust From Scratch
+- [nginr](https://github.com/svviitzerland/nginr) - Web server and reverse proxy with automatic HTTPS, load balancing and a short config file.
 
 ## JavaScript
 
