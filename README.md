@@ -230,6 +230,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [hari-libur](https://github.com/FSA-G/hari-libur) - Indonesian national holidays and cuti bersama (joint leave days) from the SKB 3 Menteri, with working-day arithmetic for JavaScript and TypeScript.
 - [coretax-mcp](https://github.com/ridloabelian/coretax-mcp) - Offline deterministic MCP server for Indonesia Coretax DJP (e-Faktur, Retur, e-Bupot Unifikasi, PPh 21 TER, SPT Masa PPN reconciliation).
 - [DotRelay Tracker](https://github.com/getdotrelay/tracker) - Under-2 KB cookie-less web analytics tracker (script tag and npm/React SDK) with automatic WhatsApp click tracking.
+- [id-coretax-validator](https://github.com/jason11758/id-coretax-validator) - Zero-dependency MIT validator for Indonesian 16-digit NPWP/NIK, 22-digit NITKU, Excel E+15 corruption, and Coretax DJP XSD XML tags (companion to https://bisnisoka.com/referensi/kamus-kode-portal-indonesia).
 
 ## Java
 
