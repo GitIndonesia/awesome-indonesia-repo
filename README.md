@@ -286,6 +286,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Basic Go](https://github.com/novalagung/dasarpemrogramangolang) - Best E-Book Learn Go in Bahasa.
 - [Python101](https://github.com/sakti/python101) - Python beginner workshop material.
 - [Dart](https://github.com/bellshade/Dart) - Belajar contoh struktur data, algoritma dan komputasi matematika yang diimplementasikan dengan menggunakan bahasa pemrograman Dart.
+- [Nimbus](https://github.com/svviitzerland/nimbus) - Free interactive course that teaches networking, the web, cloud, security and AI from zero, built like a game, in Indonesian and English.
 
 ## Linux Software
 
