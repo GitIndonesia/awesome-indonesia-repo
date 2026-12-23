@@ -231,6 +231,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [coretax-mcp](https://github.com/ridloabelian/coretax-mcp) - Offline deterministic MCP server for Indonesia Coretax DJP (e-Faktur, Retur, e-Bupot Unifikasi, PPh 21 TER, SPT Masa PPN reconciliation).
 - [DotRelay Tracker](https://github.com/getdotrelay/tracker) - Under-2 KB cookie-less web analytics tracker (script tag and npm/React SDK) with automatic WhatsApp click tracking.
 - [id-coretax-validator](https://github.com/jason11758/id-coretax-validator) - Zero-dependency MIT validator for Indonesian 16-digit NPWP/NIK, 22-digit NITKU, Excel E+15 corruption, and Coretax DJP XSD XML tags (companion to https://bisnisoka.com/referensi/kamus-kode-portal-indonesia).
+- [nodehelix-ai-sdk-provider](https://github.com/MetatechID/nodehelix-ai-sdk-provider) - Vercel AI SDK provider for DeepSeek, GLM and Seed chat models and Seedream images through the NodeHelix API (paid API key required).
 
 ## Java
 
