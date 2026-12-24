@@ -379,6 +379,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Tomoe](https://github.com/sinkaroid/tomoe) - A reliable doujinshi downloader for mankind.
 - [Booru](https://github.com/sinkaroid/booru) - Python bindings for Booru imageboards.
 - [LokaRPG](https://github.com/isyanpcr/LokaRPG) - Automatic RPG Maker MV English-to-Indonesian (EN → ID) game translator with escape-code shielding, 4-line pixel-aware layout engine, Indonesian post-editing, and local FastAPI Web UI & CLI.
+- [agent-gate](https://github.com/mudiadamz/agent-gate) - Pagar izin untuk AI agent. Tiap aksi yang lewat dicek ke file aturan: jalan, tanya manusia dulu, atau ditolak, dan keputusannya dicatat.
 
 ## R
 
