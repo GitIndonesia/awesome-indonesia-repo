@@ -175,6 +175,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 - [HiberSunda](https://github.com/hiberin/hibersunda) - The API to learn Undak Usuk Basa in Sundanese language.
 - [NAEOS](https://github.com/NAEOS-foundation/naeos) - Declarative platform engineering system: transforms specifications into validated multi-language project structures.
 - [NusaIndex](https://github.com/haikalmumtaz233/nusaindex) - Validasi, parse, dan format NIK, NPWP, nomor HP, plat, wilayah, libur, dan Rupiah untuk Go dan TypeScript, offline tanpa dependensi.
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway and token saver in one Go binary.
 
 ## Haskell
 
@@ -419,6 +420,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [merahputih.moe](https://github.com/ScathachGrip/merahputih.moe) - 📦 Pretty and moe subdomains to host your weeb project.
 - [adip-tools](https://github.com/adiprmx/adip-tools) - 1,262 free Indonesian-language tools (calculators, converters, generators); installable as a PWA, most run fully offline.
 - [Pasal.id MCP](https://github.com/Aturio/pasal-id-mcp) - Open Indonesian legislation platform ([pasal.id](https://pasal.id)) and hosted MCP server for searching 200,000+ national and regional regulations and Constitutional Court (MK) decisions from Claude, ChatGPT, Cursor, and Gemini CLI.
+- [SnipSearch](https://github.com/kevinpradith/snipsearch) - Circle to Search for Windows 11, written in PowerShell: press a hotkey, drag a box on the screen, and it opens the QR code link, a text search or Google Lens.
 
 ## Community
 
