@@ -175,6 +175,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 - [HiberSunda](https://github.com/hiberin/hibersunda) - The API to learn Undak Usuk Basa in Sundanese language.
 - [NAEOS](https://github.com/NAEOS-foundation/naeos) - Declarative platform engineering system: transforms specifications into validated multi-language project structures.
 - [NusaIndex](https://github.com/haikalmumtaz233/nusaindex) - Validasi, parse, dan format NIK, NPWP, nomor HP, plat, wilayah, libur, dan Rupiah untuk Go dan TypeScript, offline tanpa dependensi.
+- [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway and token saver in one Go binary.
 
 ## Haskell
 
@@ -232,6 +233,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [DotRelay Tracker](https://github.com/getdotrelay/tracker) - Under-2 KB cookie-less web analytics tracker (script tag and npm/React SDK) with automatic WhatsApp click tracking.
 - [id-coretax-validator](https://github.com/jason11758/id-coretax-validator) - Zero-dependency MIT validator for Indonesian 16-digit NPWP/NIK, 22-digit NITKU, Excel E+15 corruption, and Coretax DJP XSD XML tags (companion to https://bisnisoka.com/referensi/kamus-kode-portal-indonesia).
 - [nodehelix-ai-sdk-provider](https://github.com/MetatechID/nodehelix-ai-sdk-provider) - Vercel AI SDK provider for DeepSeek, GLM and Seed chat models and Seedream images through the NodeHelix API (paid API key required).
+- [convert.in](https://github.com/kevinpradith/convert.in) - Image and PDF tools that never upload a file, as a web app and a command line tool: convert images, and merge, split, compress, watermark and password-protect PDFs.
 
 ## Java
 
@@ -288,6 +290,8 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Basic Go](https://github.com/novalagung/dasarpemrogramangolang) - Best E-Book Learn Go in Bahasa.
 - [Python101](https://github.com/sakti/python101) - Python beginner workshop material.
 - [Dart](https://github.com/bellshade/Dart) - Belajar contoh struktur data, algoritma dan komputasi matematika yang diimplementasikan dengan menggunakan bahasa pemrograman Dart.
+
+- [KulikGithub](https://kulikgithub.my.id/tutorial-github-bahasa-indonesia/) - Tutorial GitHub dan Git dalam Bahasa Indonesia untuk pemula, langkah demi langkah.
 
 ## Linux Software
 
@@ -404,6 +408,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [NLP Bahasa Indonesia Resources](https://github.com/louisowen6/NLP_bahasa_resources) - This repository provides link to useful dataset and another resources for NLP in Bahasa Indonesia.
 - [SIGER LLM](https://github.com/soden46/siger-llm) - An experimental general-purpose language model built from scratch with an SSM-based architecture, LoRA fine-tuning, evaluation and optimization pipelines, with Lampung Dialek O as an early low-resource language test case.
 - [NusaStack](https://github.com/ridloabelian/nusastack) - Zero-PyTorch Indonesian Sovereign AI SDK, Stdlib HTTP/MCP Server, and Unified WASM Playground (NusaDoc + TamengNusa + NusaRAG + NusaVerif).
+- [Indo Humanizer](https://github.com/erdypwr/indo-humanizer) - AI agent skill (SKILL.md) and offline Python audit script for natural Bahasa Indonesia writing, removing AI slop, em-dashes, and stiff English calques across casual, workplace, campus, and formal KBBI/EYD registers.
 
 ## Miscellaneous
 
@@ -417,6 +422,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [merahputih.moe](https://github.com/ScathachGrip/merahputih.moe) - 📦 Pretty and moe subdomains to host your weeb project.
 - [adip-tools](https://github.com/adiprmx/adip-tools) - 1,262 free Indonesian-language tools (calculators, converters, generators); installable as a PWA, most run fully offline.
 - [Pasal.id MCP](https://github.com/Aturio/pasal-id-mcp) - Open Indonesian legislation platform ([pasal.id](https://pasal.id)) and hosted MCP server for searching 200,000+ national and regional regulations and Constitutional Court (MK) decisions from Claude, ChatGPT, Cursor, and Gemini CLI.
+- [SnipSearch](https://github.com/kevinpradith/snipsearch) - Circle to Search for Windows 11, written in PowerShell: press a hotkey, drag a box on the screen, and it opens the QR code link, a text search or Google Lens.
 
 ## Community
 
