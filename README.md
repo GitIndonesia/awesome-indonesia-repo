@@ -407,6 +407,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [NLP Bahasa Indonesia Resources](https://github.com/louisowen6/NLP_bahasa_resources) - This repository provides link to useful dataset and another resources for NLP in Bahasa Indonesia.
 - [SIGER LLM](https://github.com/soden46/siger-llm) - An experimental general-purpose language model built from scratch with an SSM-based architecture, LoRA fine-tuning, evaluation and optimization pipelines, with Lampung Dialek O as an early low-resource language test case.
 - [NusaStack](https://github.com/ridloabelian/nusastack) - Zero-PyTorch Indonesian Sovereign AI SDK, Stdlib HTTP/MCP Server, and Unified WASM Playground (NusaDoc + TamengNusa + NusaRAG + NusaVerif).
+- [Indo Humanizer](https://github.com/erdypwr/indo-humanizer) - AI agent skill (SKILL.md) and offline Python audit script for natural Bahasa Indonesia writing, removing AI slop, em-dashes, and stiff English calques across casual, workplace, campus, and formal KBBI/EYD registers.
 
 ## Miscellaneous
 
