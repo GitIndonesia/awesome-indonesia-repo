@@ -176,6 +176,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 - [NAEOS](https://github.com/NAEOS-foundation/naeos) - Declarative platform engineering system: transforms specifications into validated multi-language project structures.
 - [NusaIndex](https://github.com/haikalmumtaz233/nusaindex) - Validasi, parse, dan format NIK, NPWP, nomor HP, plat, wilayah, libur, dan Rupiah untuk Go dan TypeScript, offline tanpa dependensi.
 - [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway and token saver in one Go binary.
+- [Freejek](https://github.com/ptrkhh/freejek) - Aplikasi ojek dan taksi online nirlaba tanpa potongan: seluruh ongkos untuk driver. Server Go, aplikasi web SvelteKit, peta OpenStreetMap.
 
 ## Haskell
 
