@@ -154,7 +154,7 @@ This list aims to inspire others and hopefully give encouragement for individual
 - [WhatsApp bot](https://github.com/SlmnMEDIA/whatsapp-bot) - WhatsApp bot insideheart basis linux.
 - [Game Online Store](https://github.com/DeVoresyah/ZStore) - Online game store created with React Native.
 - [Keking](https://github.com/bayue48/keking-bot) - Discord music bot made with discord.js.
-- [gaming.men](https://github.com/mudiadamz/gaming-men) - Daftar game browser buatan orang Indonesia, langsung main di https://gaming.men. Pembuat game bisa menambahkan gamenya lewat Issues.
+- [gaming.men](https://gaming.men) - Daftar game browser buatan orang Indonesia, langsung main. Pembuat game bisa mengirim gamenya di https://gaming.men/kirim-game.
 
 ## Go
 
