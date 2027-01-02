@@ -427,7 +427,9 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 - [Pasal.id MCP](https://github.com/Aturio/pasal-id-mcp) - Open Indonesian legislation platform ([pasal.id](https://pasal.id)) and hosted MCP server for searching 200,000+ national and regional regulations and Constitutional Court (MK) decisions from Claude, ChatGPT, Cursor, and Gemini CLI.
 - [SnipSearch](https://github.com/kevinpradith/snipsearch) - Circle to Search for Windows 11, written in PowerShell: press a hotkey, drag a box on the screen, and it opens the QR code link, a text search or Google Lens.
 
-## Community
+- [superblood](https://github.com/yanstd888/superblood) - Open-source coding agent harness written in Blood: quota-aware routing, HTTP 429 fallback, Telegram supervision, scope-lock, and secret redaction. Pre-alpha, not yet safe for real API keys.
+
+- ## Community
 
 - [Komunitas Git Indonesia](https://github.com/GitIndonesia)
 - [PHP Indonesia](https://github.com/phpindonesia)
