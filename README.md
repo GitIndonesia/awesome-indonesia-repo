@@ -429,7 +429,7 @@ Menghubungkan para Software Engineer kece di tanah air yang terpaksa harus terke
 
 - [superblood](https://github.com/yanstd888/superblood) - Open-source coding agent harness written in Blood: quota-aware routing, HTTP 429 fallback, Telegram supervision, scope-lock, and secret redaction. Pre-alpha, not yet safe for real API keys.
 
-- ## Community
+## Community
 
 - [Komunitas Git Indonesia](https://github.com/GitIndonesia)
 - [PHP Indonesia](https://github.com/phpindonesia)
